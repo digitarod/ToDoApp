@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium ToDo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    
+    <main class="app-container">
+        <header>
+            <h1>My Tasks</h1>
+            <p class="subtitle">Stay organized and productive</p>
+        </header>
+
+        <section class="input-section">
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="What needs to be done?" autocomplete="off">
+                <button type="submit" id="add-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                    </svg>
+                </button>
+            </form>
+        </section>
+
+        <nav class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </nav>
+
+        <section class="list-section">
+            <ul id="todo-list">
+                <!-- ToDo items will be injected here -->
+            </ul>
+        </section>
+
+        <footer>
+            <span id="items-left">0 items left</span>
+            <button id="clear-completed">Clear Completed</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
